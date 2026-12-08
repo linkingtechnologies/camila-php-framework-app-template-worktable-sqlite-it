@@ -1,6 +1,6 @@
 <?php
 /*  This File is part of Camila PHP Framework
-    Copyright (C) 2006-2025 Umberto Bresciani
+    Copyright (C) 2006-2026 Umberto Bresciani
 
     Camila PHP Framework is free software: you can redistribute it and/or modify
     it under the terms of the GNU General Public License as published by
@@ -43,7 +43,9 @@ if ($_ENV["DATABASE_URL"] != '') {
 	define('CAMILA_DB_DSN', "sqlite3://$dbpath");
 	define('CAMILA_AUTH_DSN', "sqlite3://$dbpath");
 }
-define('CAMILA_AUTH_PASSWORD_HASHING', true);
+
+define('CAMILA_MFA_ENABLED', false);
+define('CAMILA_MFA_REQUIRED_GROUPS', CAMILA_ADM_USER_GROUP);
 
 //define('CAMILA_DB_DSN', "mysql://user:pass@host/dbname");
 //define('CAMILA_AUTH_DSN', "mysql://user:pass@host/dbname");
