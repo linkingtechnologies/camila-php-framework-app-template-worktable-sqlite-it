@@ -9,6 +9,7 @@ if (!defined('CAMILA_DB_DSN')) {
 }
 
 define('CAMILA_ADM_USER_GROUP','admin');
+define('CAMILA_MFA_REQUIRED_GROUPS', CAMILA_ADM_USER_GROUP);
 
 if (!defined('CAMILA_APPLICATION_NAME')) {
     define('CAMILA_APPLICATION_NAME', 'WorkTable');

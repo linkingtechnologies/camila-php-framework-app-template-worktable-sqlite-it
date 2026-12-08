@@ -45,7 +45,6 @@ if ($_ENV["DATABASE_URL"] != '') {
 }
 
 define('CAMILA_MFA_ENABLED', false);
-define('CAMILA_MFA_REQUIRED_GROUPS', CAMILA_ADM_USER_GROUP);
 
 //define('CAMILA_DB_DSN', "mysql://user:pass@host/dbname");
 //define('CAMILA_AUTH_DSN', "mysql://user:pass@host/dbname");
