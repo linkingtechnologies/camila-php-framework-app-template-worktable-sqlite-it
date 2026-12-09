@@ -44,10 +44,16 @@ if ($_ENV["DATABASE_URL"] != '') {
 	define('CAMILA_AUTH_DSN', "sqlite3://$dbpath");
 }
 
-define('CAMILA_MFA_ENABLED', false);
-
 //define('CAMILA_DB_DSN', "mysql://user:pass@host/dbname");
 //define('CAMILA_AUTH_DSN', "mysql://user:pass@host/dbname");
+
+
+define('CAMILA_MFA_ENABLED', false);
+
+define('CAMILA_AUTH_TOKEN_HASHING', true);
+
+define('CAMILA_LOGIN_AUDIT', true);
+define('CAMILA_LOGIN_AUDIT_DAYS', 180);
 
 define('CAMILA_CLI_REMOTE_KEY' , 'TEMP_CHANGE_ME_XNQv0mSsPC344QWOaMzs4BGtFrsbHeRb');
 
