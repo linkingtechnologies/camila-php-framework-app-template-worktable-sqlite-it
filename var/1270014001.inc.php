@@ -19,7 +19,11 @@ setlocale(LC_TIME, "it_IT.utf8");
 date_default_timezone_set('Europe/Rome');
 
 error_reporting(E_ALL & ~E_WARNING & ~E_DEPRECATED & ~E_NOTICE);
-ini_set('display_errors', 1);
+// Errors are not shown to visitors (they name folders on the server): they
+// are written in var/log/php-errors.log. Set to 1 only while debugging.
+ini_set('display_errors', 0);
+ini_set('log_errors', 1);
+ini_set('error_log', dirname(__FILE__).'/log/php-errors.log');
 ini_set('display_startup_errors', 0);
 
 define('CAMILA_VAR_ROOTDIR', dirname(__FILE__));
