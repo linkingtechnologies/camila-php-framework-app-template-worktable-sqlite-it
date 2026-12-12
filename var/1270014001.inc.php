@@ -102,7 +102,6 @@ define('CAMILA_FM_PUBDIR', CAMILA_FM_ROOTDIR.'/public');
 define('CAMILA_FM_PREFIX', 7);
 define('CAMILA_FM_DEFAULT_FOLDER', 'Allegati');
 define('CAMILA_FM_MAX_UPLOAD_SIZE', 20000000);
-define('CAMILA_FM_EXPORT_SAVETO_DISABLED', true);
 
 
 define('CAMILA_SHOW_ERRORS', false);
